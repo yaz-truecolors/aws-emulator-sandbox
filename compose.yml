@@ -1,0 +1,9 @@
+name: aws-emulator-sandbox
+
+services:
+  emulator:
+    build: aws-emulator
+    environment:
+      - EMULATOR_TELEMETRY=off
+    volumes:
+      - .aws:/home/emulator/.aws
