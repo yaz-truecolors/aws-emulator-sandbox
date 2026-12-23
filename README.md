@@ -34,6 +34,7 @@ terraform apply
 
 ```sh
 cd cdk/example
+npm ci
 cdk bootstrap
 ```
 
